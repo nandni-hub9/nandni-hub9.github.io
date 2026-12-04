@@ -1,6 +1,5 @@
 /* ==========================================================================
-   Shared Portfolio Data — Nandni Maheshwari
-   Used across all 3 portfolio designs (Navy & Gold, Swiss Editorial, Cyber Studio)
+   Portfolio Data — Nandni Maheshwari
    ========================================================================== */
 window.PORTFOLIO_DATA = {
   profile: {
@@ -23,45 +22,6 @@ window.PORTFOLIO_DATA = {
       totalProjects: 11,
     },
   },
-
-  designs: [
-    {
-      id: "swiss",
-      number: "01",
-      name: "Swiss Editorial",
-      shortName: "Swiss",
-      tagline: "Poster Grid & Archive",
-      colors: ["#F3EFE6", "#C81D25", "#111111"],
-      themeColor: "#F3EFE6",
-    },
-    {
-      id: "scrapbook",
-      number: "02",
-      name: "Scrapbook",
-      shortName: "Scrapbook",
-      tagline: "Warm Editorial & Polaroids",
-      colors: ["#FBF7F0", "#4C362E", "#D1E0EE"],
-      themeColor: "#4C362E",
-    },
-    {
-      id: "lookbook",
-      number: "03",
-      name: "Lookbook",
-      shortName: "Lookbook",
-      tagline: "Luxury Magazine & Arch",
-      colors: ["#F2ECE4", "#2A1111", "#A87B6C"],
-      themeColor: "#F2ECE4",
-    },
-    {
-      id: "navy",
-      number: "04",
-      name: "Navy & Gold",
-      shortName: "Navy & Gold",
-      tagline: "Classic Editorial & Bento",
-      colors: ["#0b1a33", "#c9a227", "#f7f4ec"],
-      themeColor: "#0b1a33",
-    },
-  ],
 
   projects: [
     {
@@ -222,58 +182,6 @@ window.PORTFOLIO_DATA = {
     },
   ],
 
-  skillGroups: [
-    { owner: "My skills", title: "Languages", items: ["Python", "PHP", "JavaScript", "Java", "C", "C#"] },
-    { owner: "My skills", title: "Web", items: ["HTML5", "CSS3", "Bootstrap"] },
-    { owner: "My skills", title: "Tools & Database", items: ["MySQL", "Git"] },
-    { owner: "Technologies used in team projects", title: "Languages", items: ["Python", "PHP", "JavaScript", "Java", "C#"] },
-    { owner: "Technologies used in team projects", title: "Web & Frameworks", items: ["HTML5", "CSS3", "Bootstrap", "Flask"] },
-    { owner: "Technologies used in team projects", title: "Databases & Tools", items: ["MySQL", "Git", "Linux", "BeautifulSoup"] },
-  ],
-
-  skillSets: {
-    core: [
-      "Python",
-      "PHP",
-      "JavaScript",
-      "Java",
-      "C",
-      "C#",
-      "HTML5",
-      "CSS3",
-      "Bootstrap",
-      "MySQL",
-      "Git",
-    ],
-    team: [
-      "Python",
-      "Flask",
-      "PHP",
-      "JavaScript",
-      "Java",
-      "C#",
-      "HTML5",
-      "CSS3",
-      "Bootstrap",
-      "MySQL",
-      "Git",
-      "Linux",
-      "BeautifulSoup",
-      "Bash",
-    ],
-  },
-
-  tickerItems: [
-    "PALANPUR, GUJARAT",
-    "HNGU PATAN",
-    "PYTHON & FLASK",
-    "PHP & MYSQL",
-    "HTML5 & CSS3",
-    "JAVASCRIPT",
-    "GITHUB: NANDNI-HUB9",
-    "OPEN FOR COLLABORATION",
-  ],
-
   scrapbookJourney: [
     {
       num: "01",
@@ -331,33 +239,6 @@ window.PORTFOLIO_DATA = {
       { title: "Languages", items: ["Python", "PHP", "JavaScript", "Java", "C#"] },
       { title: "Web & Frameworks", items: ["HTML5", "CSS3", "Bootstrap", "Flask"] },
       { title: "Databases & Tools", items: ["MySQL", "Git", "Linux", "BeautifulSoup"] },
-    ],
-  },
-
-  lookbookMeta: {
-    "01": { subtitle: "PERSONAL HTML WEB PROJECT", year: "2026" },
-    "02": { subtitle: "GITHUB REPOSITORY", year: "2026" },
-    "03": { subtitle: "6 REPOSITORIES · 36+ CONTRIBUTIONS", year: "2026" },
-    "04": { subtitle: "FULL-STACK WEB & QR SYSTEM", year: "2026" },
-    "05": { subtitle: "DIGITAL LIBRARY PORTAL", year: "2026" },
-    "06": { subtitle: "NGO PLATFORM & RAZORPAY", year: "2026" },
-    "07": { subtitle: "LEDGER & ACCOUNT SYSTEM", year: "2026" },
-    "08": { subtitle: "CORE BANKING OPERATIONS", year: "2026" },
-    "09": { subtitle: "FILE MANAGEMENT PLATFORM", year: "2026" },
-    "10": { subtitle: "DATA EXTRACTION UTILITY", year: "2026" },
-    "11": { subtitle: "SECURITY & TASK AUTOMATION", year: "2026" },
-  },
-
-  lookbookTechStack: {
-    my: [
-      { category: "LANGUAGES", wordmark: "PYTHON · PHP · JS", sub: "JAVA · C · C#", items: ["Python", "PHP", "JavaScript", "Java", "C", "C#"] },
-      { category: "WEB ARCHITECTURE", wordmark: "HTML5 & CSS3", sub: "BOOTSTRAP · RESPONSIVE UI", items: ["HTML5", "CSS3", "Bootstrap"] },
-      { category: "TOOLS & DATABASE", wordmark: "MYSQL · GIT", sub: "VERSION CONTROL & DATA", items: ["MySQL", "Git"] },
-    ],
-    team: [
-      { category: "LANGUAGES", wordmark: "PYTHON · PHP · JS", sub: "JAVA · C#", items: ["Python", "PHP", "JavaScript", "Java", "C#"] },
-      { category: "WEB & FRAMEWORKS", wordmark: "FLASK · BOOTSTRAP", sub: "HTML5 · CSS3", items: ["HTML5", "CSS3", "Bootstrap", "Flask"] },
-      { category: "DATABASES & TOOLS", wordmark: "MYSQL · LINUX", sub: "GIT · BEAUTIFULSOUP", items: ["MySQL", "Git", "Linux", "BeautifulSoup"] },
     ],
   },
 };
