@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
     stats: {
       repos: 6,
       contributions: 36,
-      totalProjects: 11,
+      totalProjects: 10,
     },
   },
 
@@ -42,20 +42,6 @@ window.PORTFOLIO_DATA = {
       owner: "My Project",
       legacyOwner: "Nandni",
       category: "my",
-      name: "Akash",
-      description: "A project repository from my GitHub profile.",
-      tags: ["Web"],
-      legacyTags: [],
-      link: "https://github.com/nandni-hub9/Akash",
-      linkLabel: "View on GitHub",
-      legacyLinkText: "View on GitHub",
-      featured: false,
-    },
-    {
-      id: "03",
-      owner: "My Project",
-      legacyOwner: "Nandni",
-      category: "my",
       name: "More on GitHub",
       description: "Six repositories in total. Visit GitHub to see all of them.",
       tags: ["GitHub"],
@@ -66,7 +52,7 @@ window.PORTFOLIO_DATA = {
       featured: false,
     },
     {
-      id: "04",
+      id: "03",
       owner: "Team Project",
       legacyOwner: "Team project",
       category: "team",
@@ -81,7 +67,7 @@ window.PORTFOLIO_DATA = {
       live: true,
     },
     {
-      id: "05",
+      id: "04",
       owner: "Team Project",
       legacyOwner: "Team project",
       category: "team",
@@ -96,7 +82,7 @@ window.PORTFOLIO_DATA = {
       live: true,
     },
     {
-      id: "06",
+      id: "05",
       owner: "Team Project",
       legacyOwner: "Team project",
       category: "team",
@@ -111,7 +97,7 @@ window.PORTFOLIO_DATA = {
       live: true,
     },
     {
-      id: "07",
+      id: "06",
       owner: "Team Project",
       legacyOwner: "Team project",
       category: "team",
@@ -125,7 +111,7 @@ window.PORTFOLIO_DATA = {
       featured: false,
     },
     {
-      id: "08",
+      id: "07",
       owner: "Team Project",
       legacyOwner: "Team project",
       category: "team",
@@ -139,7 +125,7 @@ window.PORTFOLIO_DATA = {
       featured: false,
     },
     {
-      id: "09",
+      id: "08",
       owner: "Team Project",
       legacyOwner: "Team project",
       category: "team",
@@ -153,7 +139,7 @@ window.PORTFOLIO_DATA = {
       featured: false,
     },
     {
-      id: "10",
+      id: "09",
       owner: "Team Project",
       legacyOwner: "Team project",
       category: "team",
@@ -167,7 +153,7 @@ window.PORTFOLIO_DATA = {
       featured: false,
     },
     {
-      id: "11",
+      id: "10",
       owner: "Team Project",
       legacyOwner: "Team project",
       category: "team",
@@ -187,7 +173,7 @@ window.PORTFOLIO_DATA = {
       num: "01",
       stage: "Foundations",
       script: "First steps",
-      body: "Started learning HTML, CSS, and web structure, publishing early projects like friendship and Akash on GitHub.",
+      body: "Started learning HTML, CSS, and web structure, publishing early projects like friendship on GitHub.",
       photo: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=640&q=80",
       photoAlt: "Minimal desk with laptop and warm light",
       fallbackLabel: "HTML & CSS",
