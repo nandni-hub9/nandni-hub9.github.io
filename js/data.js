@@ -11,10 +11,9 @@ window.PORTFOLIO_DATA = {
     university: "Hemchandracharya North Gujarat University",
     shortUniversity: "HNGU, Patan",
     email: "nandni.devloper17@gmail.com",
-    phone: "+91 93283 22901",
-    phoneHref: "tel:+919328322901",
     github: "https://github.com/nandni-hub9",
     githubHandle: "nandni-hub9",
+    linkedin: "https://www.linkedin.com/in/nandni-maheshwari-659893393/",
     photo: "nandu.jpeg",
     stats: {
       repos: 6,

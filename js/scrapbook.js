@@ -380,7 +380,55 @@
       });
     }
 
-    /* ---------- 10. Re-init on Design Switch ---------- */
+    /* ---------- 10. Connect with Nandni Popover ---------- */
+    var connectWidget = $("#sb-connect-widget");
+    var connectFab = $("#sb-connect-fab");
+    var connectPanel = $("#sb-connect-panel");
+    var connectClose = $("#sb-connect-close");
+    var connectCopyBtn = $("#sb-connect-copy");
+
+    function setConnectOpen(open) {
+      if (!connectWidget || !connectFab || !connectPanel) return;
+      connectWidget.classList.toggle("open", open);
+      connectFab.setAttribute("aria-expanded", open ? "true" : "false");
+      connectPanel.setAttribute("aria-hidden", open ? "false" : "true");
+    }
+
+    if (connectFab) {
+      connectFab.addEventListener("click", function (e) {
+        e.stopPropagation();
+        setConnectOpen(!connectWidget.classList.contains("open"));
+      });
+    }
+    if (connectClose) {
+      connectClose.addEventListener("click", function () {
+        setConnectOpen(false);
+      });
+    }
+    if (connectCopyBtn) {
+      connectCopyBtn.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(DATA.profile.email).catch(function () {});
+        }
+        var labelEl = connectCopyBtn.querySelector("span");
+        if (labelEl) labelEl.textContent = "Copied!";
+        if (toast) toast.classList.add("show");
+        setTimeout(function () {
+          if (labelEl) labelEl.textContent = "Copy Email";
+          if (toast) toast.classList.remove("show");
+        }, 2200);
+      });
+    }
+    document.addEventListener("click", function (e) {
+      if (connectWidget && connectWidget.classList.contains("open") && !connectWidget.contains(e.target)) {
+        setConnectOpen(false);
+      }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") setConnectOpen(false);
+    });
+
+    /* ---------- 11. Re-init on Design Switch ---------- */
     window.addEventListener("portfolio:designchange", function (e) {
       if (e.detail && e.detail.design === "scrapbook") {
         initReveals();

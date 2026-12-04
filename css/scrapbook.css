@@ -583,6 +583,15 @@ html[data-design="scrapbook"] #theme-scrapbook .sb-facts-strip strong {
   color: var(--sb-caramel);
   font-weight: 600;
 }
+html[data-design="scrapbook"] #theme-scrapbook .sb-facts-strip a {
+  text-decoration: underline;
+  text-decoration-color: rgba(158, 107, 82, 0.45);
+  text-underline-offset: 3px;
+  transition: color 0.18s;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-facts-strip a:hover {
+  color: var(--sb-caramel);
+}
 html[data-design="scrapbook"] #theme-scrapbook .sb-outline-btn {
   margin-top: 1.75rem;
   display: inline-flex;
@@ -957,6 +966,42 @@ html[data-design="scrapbook"] #theme-scrapbook .sb-copy-pill {
 html[data-design="scrapbook"] #theme-scrapbook .sb-copy-pill:hover {
   background: var(--sb-caramel);
 }
+html[data-design="scrapbook"] #theme-scrapbook .sb-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  font-size: 14.5px;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-contact-ico {
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+  background: rgba(251, 247, 240, 0.09);
+  border: 1px solid rgba(223, 201, 182, 0.22);
+  color: var(--sb-sand);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-contact-meta {
+  min-width: 0;
+  flex: 1;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-contact-label {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--sb-sand);
+  margin-bottom: 3px;
+}
 html[data-design="scrapbook"] #theme-scrapbook .sb-form-card {
   background: var(--sb-cream);
   color: var(--sb-ink);
@@ -1027,7 +1072,7 @@ html[data-design="scrapbook"] #theme-scrapbook .sb-footer-btm {
 /* Toast */
 html[data-design="scrapbook"] #theme-scrapbook .sb-toast {
   position: fixed;
-  bottom: 1.25rem;
+  bottom: 5.25rem;
   right: 1.25rem;
   z-index: 65;
   background: var(--sb-cream);
@@ -1189,4 +1234,191 @@ html[data-design="scrapbook"] #theme-scrapbook .sb-view-more-btn:hover {
   html[data-design="scrapbook"] #theme-scrapbook .sb-draw-path { stroke-dashoffset: 0 !important; transition: none !important; }
   html[data-design="scrapbook"] #theme-scrapbook .sb-polaroid:hover { transform: rotate(var(--base-tilt, 0deg)); }
   html[data-design="scrapbook"] #theme-scrapbook .sb-reveal { opacity: 1 !important; transform: none !important; }
+}
+
+/* Floating Connect with Nandni Widget */
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-widget {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 58;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-fab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 1.05rem 0.45rem 0.48rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(223, 201, 182, 0.45);
+  background: var(--sb-espresso);
+  color: var(--sb-cream);
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 14px 32px rgba(43, 31, 27, 0.28);
+  transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-fab:hover {
+  transform: translateY(-2px);
+  background: #3d2a23;
+  box-shadow: 0 18px 38px rgba(43, 31, 27, 0.34);
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-fab-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  background: var(--sb-caramel);
+  color: var(--sb-cream);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-fab-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background: #77B28C;
+  box-shadow: 0 0 0 3px rgba(119, 178, 140, 0.22);
+  flex-shrink: 0;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-panel {
+  width: min(332px, calc(100vw - 2rem));
+  background: var(--sb-cream);
+  color: var(--sb-ink);
+  border: 1px solid rgba(43, 31, 27, 0.16);
+  border-radius: 22px;
+  padding: 1.25rem;
+  box-shadow: 0 24px 56px rgba(43, 31, 27, 0.28);
+  display: none;
+  transform-origin: bottom right;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-widget.open .sb-connect-panel {
+  display: block;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-kicker {
+  display: block;
+  font-size: 1.2rem;
+  line-height: 1;
+  color: var(--sb-caramel);
+  margin-bottom: 2px;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-title {
+  margin: 0;
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--sb-ink);
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-sub {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  color: var(--sb-muted);
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-close {
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  border: 0;
+  background: var(--sb-linen);
+  color: var(--sb-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s, color 0.2s;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-close:hover {
+  background: var(--sb-cream-2);
+  color: var(--sb-ink);
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-primary-cta,
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-secondary-cta {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0.72rem 1rem;
+  border-radius: 9999px;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-primary-cta {
+  background: var(--sb-caramel);
+  color: var(--sb-cream);
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-primary-cta:hover {
+  background: var(--sb-caramel-dark);
+  transform: translateY(-1px);
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-secondary-cta {
+  background: #fff;
+  color: var(--sb-espresso);
+  border: 1px solid rgba(43, 31, 27, 0.16);
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-secondary-cta:hover {
+  background: var(--sb-linen);
+  border-color: var(--sb-caramel);
+  transform: translateY(-1px);
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(43, 31, 27, 0.1);
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-mini {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0.45rem 0.5rem;
+  border-radius: 10px;
+  background: var(--sb-linen);
+  color: var(--sb-ink);
+  font-size: 12px;
+  font-weight: 500;
+  transition: background-color 0.18s;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-mini-btn {
+  border: 0;
+  cursor: pointer;
+}
+html[data-design="scrapbook"] #theme-scrapbook .sb-connect-mini:hover {
+  background: var(--sb-cream-2);
+}
+@media (max-width: 640px) {
+  html[data-design="scrapbook"] #theme-scrapbook .sb-connect-widget {
+    right: 0.85rem;
+    bottom: 0.85rem;
+  }
+  html[data-design="scrapbook"] #theme-scrapbook .sb-connect-fab {
+    padding: 0.4rem 0.85rem 0.4rem 0.4rem;
+    font-size: 12.5px;
+  }
+  html[data-design="scrapbook"] #theme-scrapbook .sb-connect-fab-badge {
+    width: 28px;
+    height: 28px;
+  }
 }
